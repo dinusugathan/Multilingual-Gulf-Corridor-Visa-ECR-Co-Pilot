@@ -1,0 +1,8 @@
+[
+  {"id":"DEMO-AE","country":"AE","aliases":["uae","dubai","യുഎഇ","ദുബായ്","यूएई","दुबई"],"passport_months":6,"work_clearance":true,"ok_to_board_check":true},
+  {"id":"DEMO-KW","country":"KW","aliases":["kuwait","കുവൈത്ത്","കുവൈറ്റ്","कुवैत"],"passport_months":6,"work_clearance":true,"ok_to_board_check":false},
+  {"id":"DEMO-OM","country":"OM","aliases":["oman","ഒമാൻ","ओमान"],"passport_months":6,"work_clearance":true,"ok_to_board_check":false},
+  {"id":"DEMO-QA","country":"QA","aliases":["qatar","ഖത്തർ","क़तर","कतर"],"passport_months":6,"work_clearance":true,"ok_to_board_check":false},
+  {"id":"DEMO-BH","country":"BH","aliases":["bahrain","ബഹ്റൈൻ","बहरीन"],"passport_months":6,"work_clearance":true,"ok_to_board_check":false},
+  {"id":"DEMO-SA","country":"SA","aliases":["saudi arabia","സൗദി അറേബ്യ","सऊदी अरब"],"passport_months":6,"work_clearance":true,"ok_to_board_check":false}
+]
