@@ -2,6 +2,23 @@
 
 A Python portfolio implementation with fictional fixtures for six GCC countries. Its search recognizes country aliases in English, Malayalam, and Hindi without a translation service. The structured check produces review reasons for passport validity, ECR work clearance, an airline OK-to-Board flag, and Kuwait separate-PNR transit.
 
+## Desktop walkthrough
+
+These recordings show the local applications running with fictional data. Each screenshot pair shows the workspace before and after an action.
+
+### Gulf itinerary check
+
+[![Screenshot of Gulf itinerary check](media/visa-result.png)](media/visa-result.png)
+
+[Watch the narrated MP4](https://raw.githubusercontent.com/dinusugathan/Multilingual-Gulf-Corridor-Visa-ECR-Co-Pilot/main/media/visa.mp4) · [Starting screen](media/visa-start.png) · [Result screen](media/visa-result.png)
+
+To run the desktop interface, install PyQt5 in your Python environment and launch it from this directory. Each window starts with a fresh sample session.
+
+```sh
+python -m pip install PyQt5
+python desktop.py
+```
+
 ## Run locally
 
 Python 3.10 or newer. Default search and checks use the standard library.
